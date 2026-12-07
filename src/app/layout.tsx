@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Inter_Tight, JetBrains_Mono } from "next/font/google";
+import { PROFILE } from "@/lib/data";
 import "./globals.css";
 
 const sans = Inter_Tight({
@@ -20,9 +21,8 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shaik Ashraf — Full Stack Developer",
-  description:
-    "Full Stack Developer with 3.5 years of experience building web applications using Java (Spring Boot), React.js, and Microservices. Based in Hyderabad, India.",
+  title: `${PROFILE.name} — ${PROFILE.role}`,
+  description: PROFILE.summary,
   authors: [{ name: "Shaik Ashraf" }],
 };
 

@@ -58,7 +58,7 @@ export function About() {
             {PROFILE.summary}
           </p>
           <p className="lede rv" style={{ ["--i" as string]: 2 }}>
-            Currently a Full Stack Developer at Endava in Hyderabad, since July 2022.
+            Currently {PROFILE.currentRole} at {PROFILE.employer}
           </p>
           <div className="hero-actions rv" style={{ ["--i" as string]: 3, marginTop: 22 }}>
             <a className="btn" href={PROFILE.resume} download>
@@ -73,7 +73,7 @@ export function About() {
         <div className="lanyard-wrap">
           <div className="lanyard" style={{ transform: `rotate(${angle}deg)` }}>
             <div className="strap" aria-hidden="true">
-              <span>Shaik Ashraf · Full Stack Developer · </span>
+              <span>{PROFILE.name} · {PROFILE.role} · </span>
             </div>
             <div className="clip" aria-hidden="true" />
             <div className="card-scene">
@@ -93,16 +93,18 @@ export function About() {
                   }
                 }}
               >
-                <div className="id-face">
+                <div className="id-face" aria-hidden={flipped}>
                   <div className="id-band">DEVELOPER ID</div>
                   <div className="id-photo-wrap">
-                    <Image className="id-photo" src={PROFILE.portrait} alt="Placeholder portrait" width={128} height={156} />
+                    <span className="id-photo">
+                      <Image src={PROFILE.character} alt="" width={542} height={1050} sizes="280px" />
+                    </span>
                   </div>
                   <div className="id-body">
                     <strong>{PROFILE.name}</strong>
                     <p>{PROFILE.roleLine}</p>
                     <div className="id-row">
-                      <span>Dept.</span> Full Stack
+                      <span>Focus</span> Java &amp; React
                     </div>
                     <div className="id-row">
                       <span>Based</span> Hyderabad
@@ -114,7 +116,7 @@ export function About() {
                     <div className="holo" aria-hidden="true" />
                   </div>
                 </div>
-                <div className="id-face id-back">
+                <div className="id-face id-back" aria-hidden={!flipped}>
                   <h3>What I am</h3>
                   <ul>
                     {ID_BACK.map((line) => (
@@ -141,7 +143,7 @@ export function About() {
           </div>
           <div className="fact">
             <span>Role</span>
-            Full Stack Developer, Endava
+            {PROFILE.currentRole}, {PROFILE.employer}
           </div>
           <div className="fact">
             <span>Email</span>

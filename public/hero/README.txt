@@ -1,2 +1,1 @@
-Drop hero.mp4 here later, then set heroVideo to true in src/lib/data.ts.
-Optional: hero.webm. The clip should be a short intro on a white background.
+ashraf-talking.webm is the transparent, narrated hero clip. Keep captions.vtt and the transcript in src/lib/data.ts synchronized when replacing the clip.
