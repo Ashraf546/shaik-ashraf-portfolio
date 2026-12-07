@@ -27,7 +27,7 @@ export function Experience() {
         <p className="tag">05 — Experience</p>
         <h2 className="h-display rv-mask">
           <span>
-            Study, then <em>shipping.</em>
+            Work and <em>education.</em>
           </span>
         </h2>
         <div className="timeline" style={{ marginTop: 36, ["--p" as string]: progress }}>

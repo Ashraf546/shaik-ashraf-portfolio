@@ -48,11 +48,9 @@ The résumé does not include a LinkedIn URL, so the site does not invent one. A
 
 ## Talking-video hero
 
-The hero currently uses `public/portrait.jpg`, a generated stand-in portrait. To switch to a talking clip:
-
-1. Export a short intro on a white background as `public/hero/hero.mp4` (and optionally `hero.webm`).
-2. Set `heroVideo: true` in `src/lib/data.ts` and point the hero component at those files.
+Intro playback is paused on the site. The transparent WebM and captions remain
+in `public/hero/` for when playback is restored.
 
 ## Résumé
 
-`public/Shaik_Ashraf_Resume.pdf` is the file behind the Résumé download.
+`public/Shaik_Ashraf_Resume_Portfolio.pdf` is the file behind the Résumé download.

@@ -2,18 +2,22 @@ export const PROFILE = {
   name: "Shaik Ashraf",
   firstName: "Ashraf",
   initials: "SA",
-  role: "Full Stack Developer",
-  roleLine: "Full Stack Developer (Java + React)",
+  role: "Software Engineer",
+  roleLine: "Software Engineer (Java + React)",
+  experience: "4+ years",
+  currentRole: "Engineer – Developer",
+  employer: "GuhaTek Consulting Services Pvt. Ltd.",
   email: "ashrafashu546@gmail.com",
   phone: "+91-9398439866",
   phoneHref: "tel:+919398439866",
   location: "Hyderabad, India",
   github: "https://github.com/Ashraf546",
-  portrait: "/portrait.jpg",
-  resume: "/Shaik_Ashraf_Resume.pdf",
-  heroVideo: false,
+  character: "/ashraf-character.webp",
+  resume: "/Shaik_Ashraf_Resume_Portfolio.pdf",
+  heroVideo: "/hero/ashraf-talking.webm",
+  intro: "Hi, I’m Shaik Ashraf, a software engineer based in Hyderabad. I build backend services with Java and Spring Boot, and front ends with React. Most recently, I worked on a cloud-native telecom platform, building connectors and helping teams trace subscriber operations across distributed services. Take a look at my work to see what I built.",
   summary:
-    "Full Stack Developer with 3.5 years of experience building scalable, user-centric web applications using Java (Spring Boot), React.js, and Microservices. Skilled in REST APIs, Micro Frontends, and SQL databases, with hands-on experience integrating monitoring tools (Splunk, Dynatrace, Moogsoft, ASM) and AI APIs (OpenAI). Experienced in Agile delivery, CI/CD, and cloud environments (AWS, Azure) to deliver secure, high-performing applications.",
+    "Software engineer with 4+ years of experience building enterprise applications with Java, Spring Boot, and React. My recent work includes telecom API integrations, RabbitMQ workflows, MongoDB transaction tracking, and distributed tracing with New Relic. I have supported delivery with Docker, Kubernetes, Helm, and GitLab CI/CD.",
   quote:
     "I build scalable, user-centric web applications with Java, React, and microservices.",
 } as const;
@@ -35,8 +39,10 @@ export type Skill = {
   projects: string[];
 };
 
+export const TELECOM_PROJECT = "Telecom Integration Platform";
+
 export const SKILLS: Skill[] = [
-  { name: "React.js", symbol: "Re", family: "Frontend", tint: "#61dafb", projects: ["IAM", "ECS UI Framework", "FIG Resiliency & RFB", "GXBI"] },
+  { name: "React.js", symbol: "Re", family: "Frontend", tint: "#61dafb", projects: ["ECS UI Framework", "FIG Resiliency & RFB", "GXBI"] },
   { name: "Redux", symbol: "Rx", family: "Frontend", tint: "#764abc", projects: [] },
   { name: "TypeScript", symbol: "Ts", family: "Frontend", tint: "#3178c6", projects: [] },
   { name: "JavaScript", symbol: "Js", family: "Frontend", tint: "#f7df1e", projects: [] },
@@ -44,16 +50,16 @@ export const SKILLS: Skill[] = [
   { name: "Material UI", symbol: "Mu", family: "Frontend", tint: "#007fff", projects: [] },
   { name: "Micro Frontends", symbol: "Mf", family: "Frontend", tint: "#3a3a3a", projects: ["ECS UI Framework"] },
   { name: "Java", symbol: "Jv", family: "Backend", tint: "#e76f00", projects: [] },
-  { name: "Spring Boot", symbol: "Sb", family: "Backend", tint: "#6db33f", projects: ["IAM", "ECS UI Framework", "FIG Resiliency & RFB", "GXBI"] },
+  { name: "Spring Boot", symbol: "Sb", family: "Backend", tint: "#6db33f", projects: [TELECOM_PROJECT, "ECS UI Framework", "FIG Resiliency & RFB", "GXBI"] },
   { name: "Spring MVC", symbol: "Mv", family: "Backend", tint: "#6db33f", projects: [] },
   { name: "Hibernate", symbol: "Hb", family: "Backend", tint: "#59666c", projects: [] },
   { name: "JPA", symbol: "Jp", family: "Backend", tint: "#59666c", projects: [] },
-  { name: "Microservices", symbol: "Ms", family: "Backend", tint: "#3a3a3a", projects: ["IAM", "ECS UI Framework", "GXBI"] },
-  { name: "REST APIs", symbol: "Ra", family: "Backend", tint: "#3a3a3a", projects: ["IAM", "ECS UI Framework", "GXBI"] },
-  { name: "JWT", symbol: "Jw", family: "Backend", tint: "#3a3a3a", projects: ["IAM", "ECS UI Framework"] },
+  { name: "Microservices", symbol: "Ms", family: "Backend", tint: "#3a3a3a", projects: ["ECS UI Framework", "GXBI"] },
+  { name: "REST APIs", symbol: "Ra", family: "Backend", tint: "#3a3a3a", projects: ["ECS UI Framework", "GXBI"] },
+  { name: "JWT", symbol: "Jw", family: "Backend", tint: "#3a3a3a", projects: ["ECS UI Framework"] },
   { name: "MySQL", symbol: "My", family: "Databases", tint: "#4479a1", projects: ["GXBI"] },
-  { name: "PostgreSQL", symbol: "Pg", family: "Databases", tint: "#4169e1", projects: ["IAM", "ECS UI Framework", "GXBI"] },
-  { name: "MongoDB", symbol: "Mg", family: "Databases", tint: "#47a248", projects: [] },
+  { name: "PostgreSQL", symbol: "Pg", family: "Databases", tint: "#4169e1", projects: ["ECS UI Framework", "GXBI"] },
+  { name: "MongoDB", symbol: "Mg", family: "Databases", tint: "#47a248", projects: [TELECOM_PROJECT] },
   { name: "JUnit", symbol: "Ju", family: "Testing", tint: "#25a162", projects: [] },
   { name: "Mockito", symbol: "Mo", family: "Testing", tint: "#59666c", projects: [] },
   { name: "Jest", symbol: "Je", family: "Testing", tint: "#c21325", projects: [] },
@@ -62,8 +68,12 @@ export const SKILLS: Skill[] = [
   { name: "GitHub", symbol: "Gh", family: "Tools", tint: "#181717", projects: [] },
   { name: "Jenkins", symbol: "Jk", family: "Tools", tint: "#d33833", projects: [] },
   { name: "Docker", symbol: "Dk", family: "Tools", tint: "#2496ed", projects: [] },
+  { name: "RabbitMQ", symbol: "Rq", family: "Tools", tint: "#ff6600", projects: [TELECOM_PROJECT] },
+  { name: "Kong API Gateway", symbol: "Kg", family: "Tools", tint: "#087f5b", projects: [TELECOM_PROJECT] },
+  { name: "Helm", symbol: "He", family: "Tools", tint: "#277a9f", projects: [TELECOM_PROJECT] },
+  { name: "New Relic", symbol: "Nr", family: "Cloud", tint: "#008060", projects: [TELECOM_PROJECT] },
   { name: "Kafka", symbol: "Kf", family: "Tools", tint: "#231f20", projects: ["ECS UI Framework"] },
-  { name: "Kubernetes", symbol: "Ks", family: "Tools", tint: "#326ce5", projects: [] },
+  { name: "Kubernetes", symbol: "Ks", family: "Tools", tint: "#326ce5", projects: [TELECOM_PROJECT] },
   { name: "Postman", symbol: "Pm", family: "Tools", tint: "#ff6c37", projects: [] },
   { name: "IntelliJ IDEA", symbol: "Ij", family: "Tools", tint: "#000000", projects: [] },
   { name: "VS Code", symbol: "Vs", family: "Tools", tint: "#007acc", projects: [] },
@@ -99,29 +109,13 @@ export type Project = {
   description: string;
   features: string[];
   tech: string[];
-  mock: "iam" | "cards" | "heatmap" | "charts";
+  mock: "cards" | "heatmap" | "charts";
 };
 
 export const PROJECTS: Project[] = [
   {
-    id: "iam",
-    index: "01",
-    title: "IAM",
-    kicker: "Identity & Access Management",
-    description:
-      "A full-stack Identity & Access Management application to manage user access across multiple enterprise applications.",
-    features: [
-      "Role-based access control with Admin, Resource Manager, and Application Owner roles.",
-      "Spring Boot REST APIs for the access request lifecycle and approval workflows.",
-      "JWT authentication and authorization with role-based permissions.",
-      "Bulk user access provisioning through Excel.",
-    ],
-    tech: ["React.js", "Spring Boot", "REST API", "PostgreSQL", "JWT", "RBAC", "Microservices"],
-    mock: "iam",
-  },
-  {
     id: "ecs",
-    index: "02",
+    index: "01",
     title: "ECS UI Framework",
     kicker: "Banking Cards Portal",
     description:
@@ -137,7 +131,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "fig",
-    index: "03",
+    index: "02",
     title: "FIG Resiliency & RFB",
     kicker: "Banking · Fiserv",
     description:
@@ -153,7 +147,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "gxbi",
-    index: "04",
+    index: "03",
     title: "GXBI",
     kicker: "Business Intelligence",
     description:
@@ -172,21 +166,21 @@ export const CERTIFICATIONS = [
   { title: "Microfrontends with React", issuer: "Udemy", detail: "Completed 2024" },
   { title: "Building Microservices with Spring Boot and Spring Cloud", issuer: "Udemy", detail: "Completed 2024" },
   { title: "Webpack: The Complete Guide", issuer: "Udemy", detail: "Completed 2023" },
-  { title: "DevOps Certification", issuer: "Frontline Media", detail: "Pursuing, Expected 2025" },
+  { title: "DevOps Certification", issuer: "Frontline Media", detail: "Completed 2026" },
 ];
 
 export const TIMELINE = [
   {
-    year: "2016",
-    title: "Secondary School",
-    place: "SSC",
-    detail: "9.0 CGPA",
+    year: "May 2026 — Present",
+    title: PROFILE.currentRole,
+    place: PROFILE.employer,
+    detail: "Contributed to Circles Life Technology’s telecom platform through Java 21 connector services, RabbitMQ workflows, and New Relic distributed tracing.",
   },
   {
-    year: "2018",
-    title: "Senior Secondary",
-    place: "BIEAP",
-    detail: "95.6%",
+    year: "From Jul 2022",
+    title: "Full Stack Developer",
+    place: "Endava (formerly GalaxE.Solutions), Hyderabad",
+    detail: "Built Java, Spring Boot, and React applications across banking, operational monitoring, and business intelligence.",
   },
   {
     year: "2018 — 2022",
@@ -195,18 +189,23 @@ export const TIMELINE = [
     detail: "8.21 CGPA",
   },
   {
-    year: "Jul 2022 — Present",
-    title: "Full Stack Developer",
-    place: "Endava (Acquired GalaxE.Solutions), Hyderabad",
-    detail:
-      "Java, Spring Boot, React.js, microservices, REST APIs, and cloud delivery across IAM, ECS, FIG, and GXBI.",
+    year: "2018",
+    title: "Intermediate",
+    place: "BIEAP",
+    detail: "95.6%",
+  },
+  {
+    year: "2016",
+    title: "Secondary School Certificate",
+    place: "SSC",
+    detail: "9.0 CGPA",
   },
 ];
 
 export const ID_BACK = [
-  "Full Stack Developer · Java + React",
+  PROFILE.roleLine,
   "B.Tech CSE · 8.21 CGPA · JNTUK",
-  "Endava, Hyderabad · since July 2022",
-  "IAM, ECS UI, FIG Resiliency, GXBI",
-  "Monitoring, CI/CD, AWS, and Azure",
+  "GuhaTek Consulting Services · since May 2026",
+  "Telecom integrations · Circles Life Technology",
+  "Cloud deployments and distributed tracing",
 ];

@@ -1,6 +1,6 @@
 "use client";
 
-import { TechMark, brandTint } from "@/components/ui/TechMark";
+import { TechMark } from "@/components/ui/TechMark";
 import { FAMILIES, SKILLS, type Skill } from "@/lib/data";
 import { useState } from "react";
 
@@ -17,44 +17,47 @@ export function Skills() {
             The periodic table of <em>my stack.</em>
           </span>
         </h2>
-        <div className="chips" role="tablist" aria-label="Skill families">
+        <div className="chips" role="group" aria-label="Skill families">
           {FAMILIES.map((item) => (
             <button
               key={item}
               className={`chip${family === item ? " on" : ""}`}
               type="button"
-              onClick={() => setFamily(item)}
+              aria-pressed={family === item}
+              onClick={() => {
+                setFamily(item);
+                if (item !== "All") setSelected(SKILLS.find((skill) => skill.family === item) ?? SKILLS[0]);
+              }}
             >
               {item}
             </button>
           ))}
         </div>
         <div className="skills-layout">
-          <div className="table">
+          <div className="skill-grid">
             {SKILLS.map((skill, index) => {
-              const row = Math.floor(index / 8);
-              const col = index % 8;
               const dim = family !== "All" && skill.family !== family;
               return (
                 <button
                   key={skill.name}
-                  className={`tile rv${dim ? " dim" : ""}${selected.name === skill.name ? " on" : ""}`}
-                  style={{ ["--i" as string]: row + col }}
+                  data-family={skill.family}
+                  aria-pressed={selected.name === skill.name}
+                  className={`tile${dim ? " dim" : ""}${selected.name === skill.name ? " on" : ""}`}
                   type="button"
                   onMouseEnter={() => setSelected(skill)}
                   onFocus={() => setSelected(skill)}
                   onClick={() => setSelected(skill)}
                 >
-                  <small>{String(index + 1).padStart(2, "0")}</small>
-                  <b>{skill.symbol}</b>
+                  <small aria-hidden="true">{String(index + 1).padStart(2, "0")}</small>
+                  <b aria-hidden="true">{skill.symbol}</b>
                   <em>{skill.name}</em>
                 </button>
               );
             })}
           </div>
           <aside className="inspector" aria-live="polite">
-            <div className="logo-glow" style={{ ["--tint" as string]: brandTint(selected.name) }}>
-              <TechMark name={selected.name} />
+            <div className="skill-logo">
+              <TechMark name={selected.name} symbol={selected.symbol} />
             </div>
             <p className="family">{selected.family}</p>
             <h3>{selected.name}</h3>

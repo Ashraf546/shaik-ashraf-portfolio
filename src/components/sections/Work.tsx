@@ -2,24 +2,9 @@
 
 import { PROJECTS, type Project } from "@/lib/data";
 import { useState } from "react";
+import { TelecomCaseStudy } from "./TelecomCaseStudy";
 
 function Mock({ kind }: { kind: Project["mock"] }) {
-  if (kind === "iam") {
-    return (
-      <div className="mock-ui" aria-hidden="true">
-        <div className="bar" style={{ width: "46%" }} />
-        <div className="row" />
-        <div className="row" />
-        <div className="row" />
-        <div className="cells">
-          <div className="cell" />
-          <div className="cell" />
-          <div className="cell" />
-          <div className="cell" />
-        </div>
-      </div>
-    );
-  }
   if (kind === "cards") {
     return (
       <div className="mock-ui" aria-hidden="true">
@@ -63,7 +48,9 @@ export function Work() {
             Things I&apos;ve <em>built.</em>
           </span>
         </h2>
-        <div className="work-row" style={{ marginTop: 28 }}>
+        <TelecomCaseStudy />
+        <h3 className="work-archive-heading">Earlier projects</h3>
+        <div className="work-row">
           {PROJECTS.map((project) => {
             const isOpen = open === project.id;
             return (
