@@ -62,14 +62,14 @@ export function Skills() {
             <p className="family">{selected.family}</p>
             <h3>{selected.name}</h3>
             {selected.projects.length > 0 ? (
-              <>
+              <div className="skill-projects">
                 <p>Used on</p>
-                <ul>
+                <ul role="list">
                   {selected.projects.map((project) => (
                     <li key={project}>{project}</li>
                   ))}
                 </ul>
-              </>
+              </div>
             ) : (
               <p>Listed on the résumé as part of the working toolkit.</p>
             )}

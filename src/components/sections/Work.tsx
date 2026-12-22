@@ -1,40 +1,9 @@
 "use client";
 
-import { PROJECTS, type Project } from "@/lib/data";
+import { PROJECTS } from "@/lib/data";
 import { useState } from "react";
+import { ProjectPreview } from "./ProjectPreview";
 import { TelecomCaseStudy } from "./TelecomCaseStudy";
-
-function Mock({ kind }: { kind: Project["mock"] }) {
-  if (kind === "cards") {
-    return (
-      <div className="mock-ui" aria-hidden="true">
-        <div className="cell" style={{ height: 110 }} />
-        <div className="row" />
-        <div className="row" />
-      </div>
-    );
-  }
-  if (kind === "heatmap") {
-    return (
-      <div className="mock-ui" aria-hidden="true">
-        <div className="heat">
-          {[0.2, 0.45, 0.7, 0.3, 0.9, 0.55, 0.35, 0.8, 0.25, 0.6, 0.4, 0.75].map((opacity, index) => (
-            <i key={index} style={{ opacity }} />
-          ))}
-        </div>
-      </div>
-    );
-  }
-  return (
-    <div className="mock-ui" aria-hidden="true">
-      <div className="chart">
-        {[40, 70, 55, 90, 48, 76].map((height) => (
-          <i key={height} style={{ height: `${height}%` }} />
-        ))}
-      </div>
-    </div>
-  );
-}
 
 export function Work() {
   const [open, setOpen] = useState(PROJECTS[0].id);
@@ -89,10 +58,7 @@ export function Work() {
                         ))}
                       </div>
                     </div>
-                    <div className="mock">
-                      <Mock kind={project.mock} />
-                      <div className="mock-label">Illustrative UI</div>
-                    </div>
+                    <ProjectPreview kind={project.mock} />
                   </div>
                 ) : (
                   <span className="spine-label">

@@ -2,22 +2,23 @@ export const PROFILE = {
   name: "Shaik Ashraf",
   firstName: "Ashraf",
   initials: "SA",
-  role: "Software Engineer",
-  roleLine: "Software Engineer (Java + React)",
-  experience: "4+ years",
-  currentRole: "Engineer – Developer",
+  role: "Full Stack Developer",
+  roleLine: "Full Stack Developer (Java + React)",
+  experience: "4.5 years",
+  currentRole: "Full Stack Developer (Engineer)",
   employer: "GuhaTek Consulting Services Pvt. Ltd.",
   email: "ashrafashu546@gmail.com",
   phone: "+91-9398439866",
   phoneHref: "tel:+919398439866",
   location: "Hyderabad, India",
   github: "https://github.com/Ashraf546",
+  linkedin: "https://www.linkedin.com/in/shaik-ashraf-585328214",
   character: "/ashraf-character.webp",
   resume: "/Shaik_Ashraf_Resume_Portfolio.pdf",
   heroVideo: "/hero/ashraf-talking.webm",
   intro: "Hi, I’m Shaik Ashraf, a software engineer based in Hyderabad. I build backend services with Java and Spring Boot, and front ends with React. Most recently, I worked on a cloud-native telecom platform, building connectors and helping teams trace subscriber operations across distributed services. Take a look at my work to see what I built.",
   summary:
-    "Software engineer with 4+ years of experience building enterprise applications with Java, Spring Boot, and React. My recent work includes telecom API integrations, RabbitMQ workflows, MongoDB transaction tracking, and distributed tracing with New Relic. I have supported delivery with Docker, Kubernetes, Helm, and GitLab CI/CD.",
+    "Full Stack Developer with 4.5 years of experience building enterprise applications with Java, Spring Boot, React, and microservices. My work spans telecom API integrations, event-driven provisioning, and banking dashboards with Spring AI and OpenAI APIs. I also work with SQL and NoSQL databases, observability tools, and CI/CD on AWS and Azure.",
   quote:
     "I build scalable, user-centric web applications with Java, React, and microservices.",
 } as const;
@@ -39,7 +40,7 @@ export type Skill = {
   projects: string[];
 };
 
-export const TELECOM_PROJECT = "Telecom Integration Platform";
+export const TELECOM_PROJECT = "VNPT Telecom Integration";
 
 export const SKILLS: Skill[] = [
   { name: "React.js", symbol: "Re", family: "Frontend", tint: "#61dafb", projects: ["ECS UI Framework", "FIG Resiliency & RFB", "GXBI"] },
@@ -49,7 +50,7 @@ export const SKILLS: Skill[] = [
   { name: "Bootstrap", symbol: "Bs", family: "Frontend", tint: "#7952b3", projects: [] },
   { name: "Material UI", symbol: "Mu", family: "Frontend", tint: "#007fff", projects: [] },
   { name: "Micro Frontends", symbol: "Mf", family: "Frontend", tint: "#3a3a3a", projects: ["ECS UI Framework"] },
-  { name: "Java", symbol: "Jv", family: "Backend", tint: "#e76f00", projects: [] },
+  { name: "Java", symbol: "Jv", family: "Backend", tint: "#e76f00", projects: [TELECOM_PROJECT] },
   { name: "Spring Boot", symbol: "Sb", family: "Backend", tint: "#6db33f", projects: [TELECOM_PROJECT, "ECS UI Framework", "FIG Resiliency & RFB", "GXBI"] },
   { name: "Spring MVC", symbol: "Mv", family: "Backend", tint: "#6db33f", projects: [] },
   { name: "Hibernate", symbol: "Hb", family: "Backend", tint: "#59666c", projects: [] },
@@ -60,6 +61,19 @@ export const SKILLS: Skill[] = [
   { name: "MySQL", symbol: "My", family: "Databases", tint: "#4479a1", projects: ["GXBI"] },
   { name: "PostgreSQL", symbol: "Pg", family: "Databases", tint: "#4169e1", projects: ["ECS UI Framework", "GXBI"] },
   { name: "MongoDB", symbol: "Mg", family: "Databases", tint: "#47a248", projects: [TELECOM_PROJECT] },
+  { name: "Redis", symbol: "Rd", family: "Databases", tint: "#dc382d", projects: [TELECOM_PROJECT] },
+  { name: "OAuth 2.0", symbol: "Oa", family: "Backend", tint: "#3a3a3a", projects: [] },
+  { name: "RBAC", symbol: "Rb", family: "Backend", tint: "#3a3a3a", projects: [] },
+  { name: "OpenTelemetry", symbol: "Ot", family: "Cloud", tint: "#3a3a3a", projects: [TELECOM_PROJECT] },
+  { name: "GitLab CI/CD", symbol: "Gl", family: "Tools", tint: "#fc6d26", projects: [TELECOM_PROJECT] },
+  { name: "Spring AI", symbol: "Sa", family: "AI", tint: "#6db33f", projects: ["FIG Resiliency & RFB"] },
+  { name: "LLMs and RAG", symbol: "Lr", family: "AI", tint: "#3a3a3a", projects: [] },
+  { name: "LangChain", symbol: "Lc", family: "AI", tint: "#3a3a3a", projects: [] },
+  { name: "Function Calling and MCP", symbol: "Mc", family: "AI", tint: "#3a3a3a", projects: [] },
+  { name: "Embeddings and Vector Search", symbol: "Vs", family: "AI", tint: "#3a3a3a", projects: [] },
+  { name: "Prompt Engineering", symbol: "Pe", family: "AI", tint: "#3a3a3a", projects: [] },
+  { name: "AI Output Validation", symbol: "Av", family: "AI", tint: "#3a3a3a", projects: [] },
+  { name: "CleverTap (basic)", symbol: "Ct", family: "Tools", tint: "#3a3a3a", projects: [] },
   { name: "JUnit", symbol: "Ju", family: "Testing", tint: "#25a162", projects: [] },
   { name: "Mockito", symbol: "Mo", family: "Testing", tint: "#59666c", projects: [] },
   { name: "Jest", symbol: "Je", family: "Testing", tint: "#c21325", projects: [] },
@@ -83,7 +97,7 @@ export const SKILLS: Skill[] = [
   { name: "ASM", symbol: "As", family: "Cloud", tint: "#3a3a3a", projects: ["FIG Resiliency & RFB"] },
   { name: "Moogsoft", symbol: "Og", family: "Cloud", tint: "#3a3a3a", projects: [] },
   { name: "Azure", symbol: "Az", family: "Cloud", tint: "#0078d4", projects: ["FIG Resiliency & RFB"] },
-  { name: "OpenAI API", symbol: "Ai", family: "Cloud", tint: "#10a37f", projects: ["FIG Resiliency & RFB"] },
+  { name: "OpenAI API", symbol: "Ai", family: "AI", tint: "#10a37f", projects: ["FIG Resiliency & RFB"] },
   { name: "Object-Oriented Programming", symbol: "Oo", family: "Concepts", tint: "#3a3a3a", projects: [] },
   { name: "Agile / Scrum", symbol: "Ag", family: "Concepts", tint: "#3a3a3a", projects: [] },
   { name: "CI/CD Pipelines", symbol: "Ci", family: "Concepts", tint: "#3a3a3a", projects: [] },
@@ -99,6 +113,7 @@ export const FAMILIES = [
   "Tools",
   "Cloud",
   "Concepts",
+  "AI",
 ] as const;
 
 export type Project = {
@@ -117,7 +132,7 @@ export const PROJECTS: Project[] = [
     id: "ecs",
     index: "01",
     title: "ECS UI Framework",
-    kicker: "Banking Cards Portal",
+    kicker: "Banking Cards Portal · Fiserv",
     description:
       "Modular UI screens for card management, with Spring Boot APIs and a white-label architecture used across banking clients.",
     features: [
@@ -140,16 +155,16 @@ export const PROJECTS: Project[] = [
       "Requirements analysis, solutions, and suggestions for system improvements.",
       "Splunk, Dynatrace, and ASM integrated for health monitoring and alerting.",
       "Resiliency heatmaps and system health dashboards.",
-      "OpenAI API for intelligent analytics, with monitoring surfaced on Azure Dashboard.",
+      "Built monitoring analytics with Spring AI and OpenAI APIs and surfaced application health in Azure Dashboard.",
     ],
-    tech: ["Spring Boot", "React.js", "YAML", "Splunk", "Dynatrace", "ASM", "Azure", "OpenAI API"],
+    tech: ["Spring Boot", "React.js", "YAML", "Splunk", "Dynatrace", "ASM", "Azure", "Spring AI", "OpenAI API"],
     mock: "heatmap",
   },
   {
     id: "gxbi",
     index: "03",
     title: "GXBI",
-    kicker: "Business Intelligence",
+    kicker: "Business Intelligence · Cigna",
     description:
       "A business intelligence platform that brings multi-source data into interactive dashboards.",
     features: [
@@ -171,15 +186,15 @@ export const CERTIFICATIONS = [
 
 export const TIMELINE = [
   {
-    year: "May 2026 — Present",
+    year: "25 May 2026 — Present",
     title: PROFILE.currentRole,
-    place: PROFILE.employer,
-    detail: "Contributed to Circles Life Technology’s telecom platform through Java 21 connector services, RabbitMQ workflows, and New Relic distributed tracing.",
+    place: `${PROFILE.employer} · Hyderabad, India (Remote)`,
+    detail: "Built Java 21 and Spring Boot services connecting Circles.Life CXOS to VNPT. Integrated subscriber APIs and maintained asynchronous provisioning with RabbitMQ and MongoDB.",
   },
   {
-    year: "From Jul 2022",
+    year: "Jul 2022 — 18 May 2026",
     title: "Full Stack Developer",
-    place: "Endava (formerly GalaxE.Solutions), Hyderabad",
+    place: "Endava (acquired GalaxE.Solutions), Hyderabad",
     detail: "Built Java, Spring Boot, and React applications across banking, operational monitoring, and business intelligence.",
   },
   {
@@ -205,7 +220,7 @@ export const TIMELINE = [
 export const ID_BACK = [
   PROFILE.roleLine,
   "B.Tech CSE · 8.21 CGPA · JNTUK",
-  "GuhaTek Consulting Services · since May 2026",
-  "Telecom integrations · Circles Life Technology",
+  "GuhaTek Consulting Services · since 25 May 2026",
+  "VNPT Telecom Integration · Circles.Life",
   "Cloud deployments and distributed tracing",
 ];

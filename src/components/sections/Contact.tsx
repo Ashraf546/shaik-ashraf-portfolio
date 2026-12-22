@@ -64,6 +64,9 @@ export function Contact() {
             <a href={PROFILE.github} target="_blank" rel="noreferrer">
               GitHub
             </a>
+            <a href={PROFILE.linkedin} target="_blank" rel="noreferrer">
+              LinkedIn
+            </a>
             <span>{PROFILE.location}</span>
           </div>
           <div className="badge-wrap">

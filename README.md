@@ -44,12 +44,11 @@ git push -u origin main
 
 The GitHub link on the site is `https://github.com/Ashraf546`.
 
-The résumé does not include a LinkedIn URL, so the site does not invent one. Add it in `src/lib/data.ts` when you have the link.
+The contact section reads the LinkedIn profile URL from `src/lib/data.ts`.
 
 ## Talking-video hero
 
-Intro playback is paused on the site. The transparent WebM and captions remain
-in `public/hero/` for when playback is restored.
+The hero displays the character portrait. The unused intro media is in `public/hero/`.
 
 ## Résumé
 
